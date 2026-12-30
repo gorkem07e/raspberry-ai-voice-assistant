@@ -1,0 +1,9 @@
+# Personal API key
+.env
+*key*.txt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
